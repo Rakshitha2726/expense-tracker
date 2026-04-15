@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<categories>
+    <category>
+        <id>1</id>
+        <name>Salary</name>
+        <type>income</type>
+    </category>
+    <category>
+        <id>2</id>
+        <name>Freelance</name>
+        <type>income</type>
+    </category>
+    <category>
+        <id>3</id>
+        <name>Investments</name>
+        <type>income</type>
+    </category>
+    <category>
+        <id>4</id>
+        <name>Food &amp; Dining</name>
+        <type>expense</type>
+    </category>
+    <category>
+        <id>5</id>
+        <name>Transportation</name>
+        <type>expense</type>
+    </category>
+    <category>
+        <id>6</id>
+        <name>Rent &amp; Utilities</name>
+        <type>expense</type>
+    </category>
+    <category>
+        <id>7</id>
+        <name>Entertainment</name>
+        <type>expense</type>
+    </category>
+    <category>
+        <id>8</id>
+        <name>Health &amp; Fitness</name>
+        <type>expense</type>
+    </category>
+    <category>
+        <id>9</id>
+        <name>Shopping</name>
+        <type>expense</type>
+    </category>
+    <category>
+        <id>10</id>
+        <name>Other</name>
+        <type>both</type>
+    </category>
+</categories>
